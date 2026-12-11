@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="35" y1="20" x2="747" y2="439" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9E7EC"/>
+      <stop offset="1" stop-color="#B7D1D8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v450H0z"/>
+  <circle cx="737" cy="404" r="135" fill="#fff" fill-opacity=".25"/>
+  <rect x="143" y="56" width="514" height="350" rx="23" fill="#173442" fill-opacity=".13"/>
+  <rect x="135" y="48" width="514" height="350" rx="23" fill="#FAFBFC" stroke="#fff" stroke-width="4"/>
+  <rect x="135" y="48" width="514" height="48" rx="23" fill="#fff"/>
+  <path d="M135 72h514" stroke="#E6EAEC"/>
+  <rect x="157" y="61" width="22" height="22" rx="7" fill="#2A687D"/>
+  <path d="M163 68h10m-10 4h10m-10 4h6" stroke="#fff" stroke-linecap="round" stroke-width="1.5"/>
+  <text x="188" y="76" fill="#233A43" font-family="Arial,sans-serif" font-size="12" font-weight="700">Fake News Detector</text>
+  <rect x="532" y="59" width="91" height="25" rx="12" fill="#EAF3F5"/>
+  <circle cx="547" cy="71" r="7" fill="#2A687D"/>
+  <text x="544" y="74" fill="#fff" font-family="Arial,sans-serif" font-size="7" font-weight="700">A</text>
+  <text x="559" y="74" fill="#58707A" font-family="Arial,sans-serif" font-size="8">Analyst view</text>
+  <text x="163" y="129" fill="#8A9AA0" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">EDITORIAL ANALYSIS</text>
+  <text x="163" y="157" fill="#233C46" font-family="Arial,sans-serif" font-size="20" font-weight="700">Check the signal, not the noise.</text>
+  <text x="163" y="177" fill="#839299" font-family="Arial,sans-serif" font-size="9">Review a claim with transparent context and sources.</text>
+  <rect x="163" y="197" width="453" height="53" rx="12" fill="#F1F5F6" stroke="#E4EAEC"/>
+  <text x="181" y="218" fill="#51656D" font-family="Arial,sans-serif" font-size="9">Paste a headline or claim to analyze</text>
+  <text x="181" y="235" fill="#A5B0B4" font-family="Arial,sans-serif" font-size="8">“New study reveals…”</text>
+  <rect x="536" y="208" width="66" height="31" rx="10" fill="#2A687D"/>
+  <text x="549" y="227" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">Analyze</text>
+  <rect x="163" y="269" width="453" height="100" rx="14" fill="#EAF4F0"/>
+  <circle cx="201" cy="318" r="21" fill="#C8E7D7"/>
+  <path d="M190 319h7l4 7 11-16" stroke="#31805D" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <text x="235" y="300" fill="#6B8377" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">ANALYSIS SUMMARY</text>
+  <text x="235" y="321" fill="#24533F" font-family="Arial,sans-serif" font-size="13" font-weight="700">Review the evidence</text>
+  <text x="235" y="339" fill="#798D83" font-family="Arial,sans-serif" font-size="8">Sources and context help readers assess claims.</text>
+  <rect x="527" y="293" width="72" height="21" rx="10" fill="#D0EADC"/>
+  <text x="538" y="307" fill="#2B7152" font-family="Arial,sans-serif" font-size="8" font-weight="700">REVIEWED</text>
+  <text x="163" y="384" fill="#8E9BA0" font-family="Arial,sans-serif" font-size="8">Role-based access · REST API · Redux Toolkit</text>
+</svg>

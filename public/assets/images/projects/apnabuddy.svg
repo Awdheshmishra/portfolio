@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="760" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDF5E9"/>
+      <stop offset="1" stop-color="#91D6B7"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="180" y1="90" x2="650" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F0F6F1"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v450H0z"/>
+  <circle cx="692" cy="87" r="126" fill="#fff" fill-opacity=".26"/>
+  <circle cx="87" cy="417" r="116" fill="#fff" fill-opacity=".24"/>
+  <rect x="174" y="52" width="473" height="354" rx="27" fill="#143C32" fill-opacity=".12"/>
+  <rect x="166" y="43" width="473" height="354" rx="27" fill="url(#screen)" stroke="#fff" stroke-width="4"/>
+  <rect x="166" y="43" width="473" height="49" rx="25" fill="#fff"/>
+  <path d="M166 68h473" stroke="#E8EEE9"/>
+  <rect x="187" y="60" width="19" height="17" rx="6" fill="#1E7A5B"/>
+  <path d="m193 68 3 3 5-6" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <text x="215" y="73" fill="#16392F" font-family="Arial,sans-serif" font-size="15" font-weight="700">ApnaBuddy</text>
+  <rect x="512" y="57" width="102" height="22" rx="11" fill="#E0F3E9"/>
+  <text x="529" y="72" fill="#28785A" font-family="Arial,sans-serif" font-size="9" font-weight="700">CAMPUS PICKS</text>
+  <text x="192" y="124" fill="#25423A" font-family="Arial,sans-serif" font-size="12" font-weight="700">Find what you need nearby</text>
+  <rect x="190" y="138" width="421" height="35" rx="10" fill="#F2F5F1"/>
+  <circle cx="207" cy="155" r="5" stroke="#788C82" stroke-width="2"/>
+  <path d="m211 159 4 4" stroke="#788C82" stroke-linecap="round" stroke-width="2"/>
+  <text x="224" y="159" fill="#8A9991" font-family="Arial,sans-serif" font-size="10">Search for a study table, cycle...</text>
+  <rect x="190" y="188" width="130" height="130" rx="14" fill="#E9F2EC"/>
+  <rect x="336" y="188" width="130" height="130" rx="14" fill="#F4E9D7"/>
+  <rect x="482" y="188" width="129" height="130" rx="14" fill="#E8EAF4"/>
+  <rect x="220" y="218" width="70" height="46" rx="7" fill="#C77E52"/>
+  <path d="M227 265v22m55-22v22M216 287h77" stroke="#855339" stroke-linecap="round" stroke-width="5"/>
+  <rect x="365" y="215" width="72" height="55" rx="7" fill="#F4F0E8" stroke="#D3C4AD" stroke-width="3"/>
+  <path d="M401 215v55m-36-28h72" stroke="#D3C4AD" stroke-width="2"/>
+  <circle cx="547" cy="229" r="17" fill="#F4F6FC"/>
+  <circle cx="547" cy="229" r="10" stroke="#596C9C" stroke-width="3"/>
+  <path d="M547 212c20 17 20 18 0 34m-17-17h34" stroke="#596C9C" stroke-width="2"/>
+  <text x="201" y="298" fill="#294239" font-family="Arial,sans-serif" font-size="10" font-weight="700">Study desk</text>
+  <text x="347" y="298" fill="#294239" font-family="Arial,sans-serif" font-size="10" font-weight="700">Mini fridge</text>
+  <text x="494" y="298" fill="#294239" font-family="Arial,sans-serif" font-size="10" font-weight="700">Bicycle</text>
+  <rect x="190" y="337" width="421" height="34" rx="11" fill="#E1F2E9"/>
+  <circle cx="208" cy="354" r="6" fill="#1E7A5B"/>
+  <path d="m205 354 2 2 4-5" stroke="#fff" stroke-linecap="round" stroke-width="1.5"/>
+  <text x="223" y="358" fill="#28664E" font-family="Arial,sans-serif" font-size="10" font-weight="700">Borrow nearby. Return with ease.</text>
+</svg>

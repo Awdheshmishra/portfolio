@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="35" y1="24" x2="766" y2="429" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4DED4"/>
+      <stop offset="1" stop-color="#E7C3A8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="153" y1="59" x2="625" y2="399" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAF9F5"/>
+      <stop offset="1" stop-color="#F1F4EF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v450H0z"/>
+  <circle cx="734" cy="61" r="118" fill="#fff" fill-opacity=".24"/>
+  <rect x="150" y="55" width="500" height="350" rx="25" fill="#583322" fill-opacity=".14"/>
+  <rect x="142" y="47" width="500" height="350" rx="25" fill="url(#panel)" stroke="#fff" stroke-width="4"/>
+  <rect x="142" y="47" width="500" height="48" rx="24" fill="#fff"/>
+  <path d="M142 71h500" stroke="#EBEAE5"/>
+  <circle cx="167" cy="71" r="10" fill="#B9522D"/>
+  <path d="M161 72c3-8 10-8 13 0-3 8-10 8-13 0Z" stroke="#fff" stroke-width="1.4"/>
+  <text x="185" y="75" fill="#3C433C" font-family="Arial,sans-serif" font-size="12" font-weight="700">Climate Intelligence</text>
+  <rect x="521" y="58" width="93" height="24" rx="12" fill="#FAEEE6"/>
+  <circle cx="536" cy="70" r="4" fill="#E88350"/>
+  <text x="546" y="73" fill="#97634A" font-family="Arial,sans-serif" font-size="8">LIVE FORECAST</text>
+  <text x="169" y="125" fill="#6E776F" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">LOCAL CONDITIONS</text>
+  <text x="169" y="155" fill="#273A35" font-family="Arial,sans-serif" font-size="19" font-weight="700">Lucknow, India</text>
+  <text x="169" y="176" fill="#8B938D" font-family="Arial,sans-serif" font-size="9">Updated just now</text>
+  <circle cx="536" cy="146" r="27" fill="#F3C86A"/>
+  <path d="M536 105v-9m0 101v-9m41-42h9m-101 0h9m71-29 7-7m-72 72 7-7m58 0 7 7m-72-72 7 7" stroke="#E2AA4F" stroke-linecap="round" stroke-width="3"/>
+  <text x="572" y="153" fill="#253A33" font-family="Arial,sans-serif" font-size="27" font-weight="700">31°</text>
+  <text x="572" y="169" fill="#859089" font-family="Arial,sans-serif" font-size="8">PARTLY CLOUDY</text>
+  <rect x="166" y="201" width="452" height="157" rx="14" fill="#fff"/>
+  <text x="184" y="225" fill="#45544C" font-family="Arial,sans-serif" font-size="10" font-weight="700">Environmental outlook</text>
+  <text x="184" y="241" fill="#9AA19B" font-family="Arial,sans-serif" font-size="8">AI-assisted forecast · next 7 days</text>
+  <path d="M191 321c28-48 54-57 83-42s43 22 70-12 45 14 67 4 37-38 62-27 44 19 63-3 33-11 60-27" stroke="#C56D49" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M191 321c28-48 54-57 83-42s43 22 70-12 45 14 67 4 37-38 62-27 44 19 63-3 33-11 60-27v110H191V321Z" fill="#E9A37C" fill-opacity=".12"/>
+  <path d="M187 333h414" stroke="#EAEBE6"/>
+  <circle cx="274" cy="279" r="5" fill="#fff" stroke="#C56D49" stroke-width="3"/>
+  <circle cx="344" cy="267" r="5" fill="#fff" stroke="#C56D49" stroke-width="3"/>
+  <circle cx="411" cy="271" r="5" fill="#fff" stroke="#C56D49" stroke-width="3"/>
+  <circle cx="473" cy="244" r="5" fill="#fff" stroke="#C56D49" stroke-width="3"/>
+  <text x="177" y="379" fill="#969D97" font-family="Arial,sans-serif" font-size="8">Weather trends · Climate signals · Forecast insights</text>
+</svg>

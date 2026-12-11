@@ -1,39 +1,55 @@
-# Portfolio Website
+# Awdhesh Mishra — Portfolio
 
-This is my personal portfolio website showcasing my skills, education, experience, and projects.  
-It is built using **HTML, CSS, and JavaScript**.
+Personal portfolio built with React and Vite. It includes a responsive layout,
+project filters, animated section reveals, an updated profile photo and resume,
+and links to deployed projects.
 
-## 🚀 Features
-- Responsive design with modern UI
-- Sections for:
-  - Home
-  - Services
-  - Skills
-  - Education
-  - Experience
-  - Contact form
-- Custom styles with CSS
-- Interactive form validation using JavaScript
+## Run locally
 
-## 📂 Project Structure
-- `index.htm` → Main HTML file
-- `style.css` → General stylesheet
-- `portfolio_styles.css` → Additional portfolio-specific styles
-- `final_script.js` → JavaScript for form handling and UI effects
-- `README.md` → Project documentation
+```bash
+npm install
+npm run dev
+```
 
-## 🛠️ Technologies Used
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES6)**
-- **Tailwind CSS classes** (for styling in some components)
+Create and preview a production build:
 
-## 📸 Preview
-The portfolio includes:
-- A header with navigation links
-- Sections for services, skills, education, and experience
-- Contact form with email validation
-- Placeholder for profile photo and resume
+```bash
+npm run build
+npm run preview
+```
 
-## 📬 Contact
-Created by **Awd
+## Deployment
+
+The project is configured for Vercel. Import the repository and use the
+included `vercel.json`; Vercel builds the site with `npm run build` and serves
+the generated `dist/` directory.
+
+## Project structure
+
+```text
+public/
+  assets/
+    images/
+      projects/       Project cover illustrations
+    resume/           Current downloadable resume
+src/
+  components/         Portfolio sections and navigation
+  data/               Profile, project, and skill content
+  App.jsx             Page composition and shared scroll effects
+  main.jsx            React entry point
+  styles.css          Responsive design system and page styles
+index.html             Vite HTML entry
+vite.config.js         Vite configuration
+vercel.json            Production deployment settings
+```
+
+## Featured projects
+
+- [ApnaBuddy](https://apnabuddy.vercel.app/) — campus-first peer-to-peer
+  rental marketplace.
+- [Infinity](https://free-yt.vercel.app/) — installable video discovery app.
+- [NepCart](https://npcart.vercel.app/) — MERN e-commerce application.
+- [Climate Intelligence Hub](https://climate-frontend-i8x6.onrender.com/) —
+  weather insights and environmental forecasts.
+- [Fake News Detector](https://github.com/Awdheshmishra/fake-news-detector-1) —
+  MERN application with role-based access and Redux Toolkit.

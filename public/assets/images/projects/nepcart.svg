@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="20" x2="727" y2="441" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8F1E5"/>
+      <stop offset="1" stop-color="#B9D9CF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h800v450H0z"/>
+  <circle cx="705" cy="391" r="131" fill="#fff" fill-opacity=".23"/>
+  <rect x="137" y="55" width="526" height="350" rx="24" fill="#153D34" fill-opacity=".12"/>
+  <rect x="129" y="47" width="526" height="350" rx="24" fill="#FFF" stroke="#fff" stroke-width="4"/>
+  <rect x="129" y="47" width="526" height="51" rx="24" fill="#fff"/>
+  <path d="M129 72h526" stroke="#E8EEE9"/>
+  <text x="158" y="78" fill="#1E7659" font-family="Arial,sans-serif" font-size="17" font-weight="700">nepcart</text>
+  <text x="293" y="75" fill="#78877F" font-family="Arial,sans-serif" font-size="8">Shop</text>
+  <text x="330" y="75" fill="#78877F" font-family="Arial,sans-serif" font-size="8">Collections</text>
+  <text x="391" y="75" fill="#78877F" font-family="Arial,sans-serif" font-size="8">About</text>
+  <circle cx="593" cy="72" r="12" fill="#E7F3ED"/>
+  <path d="M590 67h7l-1 9h-5l-1-9Zm1-2 1-3h4l1 3" stroke="#31785D" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <rect x="156" y="121" width="469" height="82" rx="16" fill="#EAF5EF"/>
+  <text x="179" y="151" fill="#1B4336" font-family="Arial,sans-serif" font-size="19" font-weight="700">Find something you love.</text>
+  <text x="179" y="169" fill="#6C8177" font-family="Arial,sans-serif" font-size="9">Everyday finds, made easy to discover.</text>
+  <rect x="500" y="140" width="97" height="31" rx="15" fill="#1E7A5B"/>
+  <text x="518" y="159" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="700">Browse products</text>
+  <rect x="156" y="220" width="141" height="137" rx="13" fill="#F7E5D6"/>
+  <rect x="313" y="220" width="141" height="137" rx="13" fill="#EBE9F5"/>
+  <rect x="470" y="220" width="155" height="137" rx="13" fill="#F5EED8"/>
+  <rect x="196" y="244" width="61" height="70" rx="9" fill="#F3C786"/>
+  <path d="M208 243v-9c0-15 37-15 37 0v9" stroke="#D39B4E" stroke-width="5"/>
+  <path d="M215 260h24m-24 12h24" stroke="#fff" stroke-linecap="round" stroke-width="3"/>
+  <rect x="354" y="243" width="60" height="70" rx="10" fill="#9E9CB5"/>
+  <rect x="363" y="252" width="42" height="49" rx="4" fill="#DAD8E8"/>
+  <path d="M374 259h20m-20 8h20m-20 8h13" stroke="#9894AF" stroke-linecap="round" stroke-width="2"/>
+  <path d="M516 275h66l-8 39h-49l-9-39Zm-8-13h14l7 13m0 0h41" stroke="#A37A3F" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <circle cx="535" cy="322" r="4" fill="#A37A3F"/>
+  <circle cx="568" cy="322" r="4" fill="#A37A3F"/>
+  <text x="170" y="339" fill="#705C49" font-family="Arial,sans-serif" font-size="8" font-weight="700">Everyday carry</text>
+  <text x="328" y="339" fill="#605C78" font-family="Arial,sans-serif" font-size="8" font-weight="700">Tech essentials</text>
+  <text x="484" y="339" fill="#76613C" font-family="Arial,sans-serif" font-size="8" font-weight="700">Shop the edit</text>
+</svg>
