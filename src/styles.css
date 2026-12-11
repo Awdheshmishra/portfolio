@@ -26,7 +26,6 @@ html {
 }
 
 body {
-  min-width: 320px;
   margin: 0;
   overflow-x: clip;
   line-height: 1.6;
@@ -951,6 +950,42 @@ footer {
 
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 681px) and (max-width: 820px) {
+  .hero {
+    min-height: 650px;
+    padding: 150px 0 70px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(250px, 0.92fr);
+    gap: 32px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 6.1vw, 58px);
+  }
+
+  .hero-copy {
+    font-size: 16px;
+  }
+
+  .hero-art {
+    width: min(300px, 100%);
+  }
+
+  .hero-socials {
+    gap: 8px 14px;
+  }
+
+  .float-card.top {
+    left: -18px;
+  }
+
+  .float-card.bottom {
+    right: -20px;
   }
 }
 

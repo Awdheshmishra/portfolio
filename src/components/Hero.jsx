@@ -49,7 +49,7 @@ export default function Hero() {
               alt="Portrait of Awdhesh Mishra"
               width="768"
               height="1024"
-              fetchPriority="high"
+              fetchpriority="high"
             />
             <div className="photo-caption">
               <span className="mono">PROFILE / 2026</span>
