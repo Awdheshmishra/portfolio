@@ -30,10 +30,27 @@ export default function Hero() {
             <span className="pulse" aria-hidden="true" />
             Open to software engineering opportunities
           </div>
+          <div className="hero-socials" aria-label="Professional profiles">
+            <a href={profile.github} target="_blank" rel="noreferrer">
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a href={profile.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+            <a href={profile.leetcode} target="_blank" rel="noreferrer">
+              LeetCode <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
         <div className="hero-art">
           <div className="photo-frame">
-            <img src={profile.photo} alt="Portrait of Awdhesh Mishra" />
+            <img
+              src={profile.photo}
+              alt="Portrait of Awdhesh Mishra"
+              width="768"
+              height="1024"
+              fetchPriority="high"
+            />
             <div className="photo-caption">
               <span className="mono">PROFILE / 2026</span>
               <span>Lucknow, India</span>
@@ -44,8 +61,8 @@ export default function Hero() {
             <span>problems solved</span>
           </div>
           <div className="float-card bottom">
-            <strong>01</strong>
-            <span>curious mind</span>
+            <strong>2027</strong>
+            <span>B.Tech CSE</span>
           </div>
         </div>
       </div>

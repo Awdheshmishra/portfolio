@@ -44,6 +44,9 @@ export default function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Skip to content
+      </a>
       <div
         aria-hidden="true"
         className="scroll-progress"
@@ -52,7 +55,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <Stats />
-      <main>
+      <main id="main-content" tabIndex="-1">
         <About />
         <Projects />
         <Skills />

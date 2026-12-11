@@ -20,9 +20,12 @@ npm run preview
 
 ## Deployment
 
-The project is configured for Vercel. Import the repository and use the
-included `vercel.json`; Vercel builds the site with `npm run build` and serves
-the generated `dist/` directory.
+The project is configured for Vercel and Netlify. Both build with
+`npm run build` and publish the generated `dist/` directory (`vercel.json` and
+`netlify.toml`).
+
+Search metadata, Person structured data, `robots.txt`, and `sitemap.xml` are
+included for the deployed portfolio URL.
 
 ## Project structure
 
@@ -41,6 +44,9 @@ src/
 index.html             Vite HTML entry
 vite.config.js         Vite configuration
 vercel.json            Production deployment settings
+netlify.toml           Netlify build and publish settings
+public/robots.txt      Crawler access rules
+public/sitemap.xml     Public page sitemap
 ```
 
 ## Featured projects
